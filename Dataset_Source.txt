@@ -1,0 +1,20 @@
+# DATASET SOURCE
+
+**Project:** Global Superstore Sales & Profitability Intelligence Dashboard
+
+**Dataset Name:** Global Superstore
+
+**Source Platform:** Kaggle
+
+**Source Website:** https://www.kaggle.com/datasets
+
+**Dataset Details:**
+- Historical Period: 2011–2014
+- Total Records: 51,290
+- Total Columns: 24
+
+**Usage Note:**
+Dataset obtained through Kaggle. Please verify the original dataset uploader, exact dataset URL and license before redistribution.
+
+**Purpose:**
+Used for sales analysis, profitability analysis, trend analysis and forecasting using Power BI.
