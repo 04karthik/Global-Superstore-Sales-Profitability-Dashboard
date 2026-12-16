@@ -1,0 +1,133 @@
+# GLOBAL SUPERSTORE
+## Sales & Profitability Intelligence Dashboard
+
+**Project Report**
+
+**Prepared By:** Karthik A  
+**Domain:** Data Analytics & Business Intelligence  
+**Tool:** Microsoft Power BI  
+**Project Status:** Completed
+
+---
+
+## 1. Introduction
+
+The Global Superstore Sales & Profitability Intelligence Dashboard is an interactive Business Intelligence project developed using Microsoft Power BI.
+
+The main purpose of this project is to analyze sales performance, profitability, customer segments, product categories, and regional business trends.
+
+The dashboard transforms raw transactional data into meaningful visual insights to support better business decision-making.
+
+## 2. Project Objectives
+
+- Analyze overall sales and profit performance.
+- Identify top-performing regions and products.
+- Understand customer segment performance.
+- Evaluate category-wise sales and profitability.
+- Analyze monthly and quarterly revenue trends.
+- Explore future sales forecasting.
+- Provide strategic business recommendations.
+
+## 3. Dataset Description
+
+**Dataset Name:** Global Superstore  
+**Source:** Kaggle  
+**Historical Period:** 2011–2014  
+**Total Records:** 51,290  
+**Total Columns:** 24
+
+### Important Attributes
+
+- Order ID
+- Order Date
+- Ship Date
+- Customer ID
+- Customer Name
+- Region
+- Country
+- Category
+- Sub-Category
+- Product Name
+- Sales
+- Profit
+- Quantity
+- Discount
+
+## 4. Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| Power BI Desktop | Dashboard development |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures and calculations |
+| Data Modelling | Table relationships |
+| Data Visualization | Business insights |
+
+## 5. Dashboard Development
+
+The dashboard consists of six analytical pages.
+
+### Page 1 – Project Overview
+Provides project introduction, dataset details and navigation to other dashboard pages.
+
+### Page 2 – Executive Summary
+Displays important business KPIs such as Total Sales, Total Profit, Total Orders and Profit Margin.
+
+### Page 3 – Root Cause Analysis
+Analyzes the factors influencing sales and profitability across regions, products and customer segments.
+
+### Page 4 – Performance Scorecard
+Evaluates business performance using key performance indicators and comparative analysis.
+
+### Page 5 – Forecast & Trend Analysis
+Analyzes revenue and profit trends using daily and quarterly visualizations, moving averages and sales forecasting.
+
+### Page 6 – Strategic Recommendations
+Presents growth opportunities, regional investment priorities, product investment analysis and strategic business insights.
+
+## 6. Key Features
+
+- Interactive slicers and filters.
+- Multi-page dashboard navigation.
+- Dynamic KPI calculations.
+- Regional and category-wise analysis.
+- Monthly and quarterly trend analysis.
+- Forecast visualization with confidence intervals.
+- Business performance monitoring.
+
+## 7. Business Benefits
+
+This dashboard helps decision-makers:
+
+1. Identify profitable products and regions.
+2. Monitor overall sales performance.
+3. Understand customer purchasing patterns.
+4. Identify business growth opportunities.
+5. Evaluate profitability trends.
+6. Make data-driven business decisions.
+
+## 8. Limitations
+
+- Forecast results are estimates based on historical patterns.
+- Missing dataset values may affect some analyses.
+- Business recommendations depend on the available dataset and its coverage.
+
+## 9. Future Enhancements
+
+- Add advanced predictive analytics.
+- Integrate real-time sales data.
+- Improve forecasting accuracy through model evaluation.
+- Develop automated business reporting.
+
+## 10. Conclusion
+
+The Global Superstore Sales & Profitability Intelligence Dashboard demonstrates the practical application of Power BI, Power Query and DAX in business analytics.
+
+The project provides an interactive environment for understanding sales, profitability, business trends and potential growth opportunities.
+
+It helped strengthen practical skills in data cleaning, data modelling, DAX calculations, dashboard design and business intelligence.
+
+---
+
+**Prepared By:** Karthik A  
+**Project:** Global Superstore Sales & Profitability Intelligence Dashboard
